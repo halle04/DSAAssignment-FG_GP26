@@ -13,13 +13,13 @@ namespace Environment {
 
         public void OnInteract() {
             if(testTask.Queue.Count > 0 && employeeUI != null) {
-                //employeeUI.OpenScreen();
+                employeeUI.OpenScreen();
                 testTask.Dequeue().Execute();
 
 
-                //if(employeeUI != null) {
-                //    employeeUI.OpenScreen();
-                //}
+                if(employeeUI != null) {
+                    employeeUI.OpenScreen();
+                }
             }
         }
     }
